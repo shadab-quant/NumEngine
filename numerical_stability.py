@@ -1,4 +1,4 @@
-import math1
+import math
 x = 1e16
 
 # Direct formula
